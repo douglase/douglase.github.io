@@ -8,9 +8,12 @@ published: true
 <a href="{{site.ads_custom_search}}">Astrophysics Data System</a> | <a href="{{site.contact_page}}">Contact</a>
 ### An astronomer building space telescopes large and small -- with a focus on directly imaging  exoplanets: worlds around other stars
 ---
-I joined the faculty of [UArizona's Steward Observatory in Spring 2019](https://www.as.arizona.edu/people/faculty/ewan-douglas) and lead the [UArizona Space Astrophysics Lab](https://uasal.github.io). 
+I joined the faculty of [UArizona's Steward Observatory in Spring 2019][(https://www.as.arizona.edu/people/faculty/ewan-douglas](https://astro.arizona.edu/person/ewan-douglas)) and lead the [UArizona Space Astrophysics Lab](https://uasal.github.io). 
+
+I am presently the University of Arizona Principal Investigator leading [building two instruments for the Lazuli Space Telescope](https://news.arizona.edu/news/u-build-instruments-new-space-telescope), part of the Eric and Wendy Schmidt Observatory system. The two U of A-built instruments – the ExtraSolar Coronagraph (ESC) and the Widefield Context Camera (WCC) – will work in tandem aboard Lazuli to explore a range of astrophysical questions. The coronagraph will image giant planets and dust disks around nearby stars, providing improvements of several orders of magnitude over the Hubble Space Telescope's sensitivity. The WCC is a general-purpose astrophysics instrument with an array of sensors and filters for high-resolution astrophysics studies.
 
 As a postdoctoral associate in Prof. Kerri Cahoy's [STAR Lab](http://starlab.mit.edu), part of  MIT's Dept. of Aeronautics and Astronautics, I was the payload engineer for the [DeMi CubeSat](https://dspace.mit.edu/handle/1721.1/114748) to test deformable mirrors in space and enable the next generation of exoplanet imaging space telescopes.
+
 
 ![DeMi CubeSat deploying from the International Space Station, Courtesy NASA and NanoRacks.](images/fspas-08-676281-g005.jpg)  |  ![Hubble Space Telescope, courtesy STScI](images/stsci_spacecraft_28_lg_web.jpg)
   -------------  | -------------
